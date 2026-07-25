@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Butler — Support</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1c1c1e;
+    --muted: #6b6b70;
+    --line: #e3e3e6;
+    --tint: #2f6f4e;
+    --card: #f7f7f8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #131315;
+      --fg: #f2f2f4;
+      --muted: #9a9aa0;
+      --line: #2c2c30;
+      --tint: #6fbf95;
+      --card: #1c1c1f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 1.75rem; margin-bottom: 2.5rem; }
+  h1 { font-size: 2rem; margin: 0 0 .35rem; letter-spacing: -.02em; }
+  .tagline { color: var(--muted); margin: 0; }
+  h2 {
+    font-size: 1.3rem; margin: 2.75rem 0 .75rem; letter-spacing: -.01em;
+    padding-top: 1.75rem; border-top: 1px solid var(--line);
+  }
+  h2:first-of-type { border-top: 0; padding-top: 0; margin-top: 2rem; }
+  h3 { font-size: 1.05rem; margin: 1.75rem 0 .4rem; }
+  p { margin: .75rem 0; }
+  a { color: var(--tint); }
+  ul { padding-left: 1.25rem; }
+  li { margin: .4rem 0; }
+  .contact {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 1.25rem 1.5rem; margin: 1.5rem 0;
+  }
+  .contact p { margin: .4rem 0; }
+  .mail { font-size: 1.15rem; font-weight: 600; }
+  .langbar { margin-bottom: 2rem; font-size: .95rem; }
+  .langbar a { margin-right: 1rem; }
+  footer {
+    margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: .9rem;
+  }
+  .todo {
+    background: #fff4d6; color: #5a4300; border: 1px solid #e8c76a;
+    border-radius: 10px; padding: 1rem 1.25rem; margin: 1.5rem 0; font-size: .95rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    .todo { background: #3a3011; color: #f5dfa0; border-color: #6b5720; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Butler</h1>
+  <p class="tagline">Abo-Assistent für iPhone — Support &amp; Kontakt</p>
+</header>
+
+<div class="langbar">
+  <a href="#deutsch">Deutsch</a>
+  <a href="#english">English</a>
+  <a href="privacy.html">Datenschutz / Privacy</a>
+</div>
+
+<!-- ============================= DEUTSCH ============================= -->
+<h2 id="deutsch">Hilfe &amp; Kontakt</h2>
+
+<p>
+  Butler behält deine Abos im Blick: was sie im Monat und im Jahr kosten, wann
+  die nächste Abbuchung kommt und wann eine Kündigungsfrist abläuft.
+</p>
+
+<div class="contact">
+  <p>Fragen, Fehler gefunden oder ein Wunsch? Schreib mir einfach:</p>
+  <p class="mail"><a href="mailto:guido.lammers@mac.com?subject=Butler%20Support">guido.lammers@mac.com</a></p>
+  <p style="color:var(--muted)">Ich antworte in der Regel innerhalb von zwei Werktagen.</p>
+</div>
+
+<p>
+  Damit ich schneller helfen kann, schreib bitte dazu: welches iPhone du nutzt,
+  welche iOS-Version, und welche Butler-Version (steht in der App unter
+  <em>Einstellungen → Über → Version</em>).
+</p>
+
+<h2>Häufige Fragen</h2>
+
+<h3>Ich bekomme keine Erinnerungen</h3>
+<p>
+  Butler erstellt Erinnerungen direkt auf deinem iPhone — dafür braucht die App
+  die Berechtigung für Mitteilungen. Prüfe in den iOS-Einstellungen unter
+  <em>Mitteilungen → Butler</em>, ob „Mitteilungen erlauben“ aktiv ist. Prüfe
+  außerdem, ob bei dem Abo überhaupt eine Erinnerung eingestellt ist: in der
+  Detailansicht des Abos unter <em>Erinnerungen</em>.
+</p>
+<p>
+  Ein Hinweis zum Fokus-Modus: Wenn „Nicht stören“ aktiv ist, wird die
+  Erinnerung zwar erstellt, aber leise zugestellt. Sie liegt dann in der
+  Mitteilungszentrale.
+</p>
+
+<h3>Wie storniere ich Butler Premium?</h3>
+<p>
+  Das Jahresabo verwaltest du wie jedes andere App-Store-Abo direkt bei Apple —
+  nicht in Butler. Öffne die iOS-<em>Einstellungen</em>, tippe oben auf deinen
+  Namen, dann auf <em>Abonnements</em>, wähle Butler und dann
+  <em>Abo kündigen</em>. Premium bleibt bis zum Ende des bezahlten Zeitraums
+  aktiv. Der einmalige Kauf („für immer“) ist kein Abo und muss nicht gekündigt
+  werden.
+</p>
+
+<h3>Ich habe Premium gekauft, die App zeigt es aber nicht an</h3>
+<p>
+  Das passiert typischerweise nach einem Gerätewechsel oder einer
+  Neuinstallation. Gehe in Butler auf <em>Einstellungen → Käufe
+  wiederherstellen</em>. Wichtig: Du musst mit derselben Apple-ID angemeldet
+  sein, mit der du gekauft hast.
+</p>
+
+<h3>Wo liegen meine Daten?</h3>
+<p>
+  Ausschließlich auf deinem iPhone. Butler hat keinen Server und verlangt keinen
+  Account. Details stehen in der
+  <a href="privacy.html">Datenschutzerklärung</a>.
+</p>
+
+<h3>Wie bekomme ich meine Daten heraus?</h3>
+<p>
+  <em>Einstellungen → CSV exportieren.</em> Du bekommst eine Tabellendatei mit
+  allen Abos, die du zum Beispiel in Numbers oder Excel öffnen kannst. Der
+  Export ist auch in der kostenlosen Version enthalten — deine Daten bleiben
+  deine, unabhängig davon, ob du zahlst.
+</p>
+
+<h3>Wie lösche ich alle meine Daten?</h3>
+<p>
+  Lösche einfach die App. Da alles lokal gespeichert ist, sind damit auch alle
+  Daten weg. Es bleibt nichts auf einem Server zurück, weil es keinen gibt.
+</p>
+
+<h3>Was kostet Butler?</h3>
+<p>
+  Butler ist für bis zu fünf Abos kostenlos — inklusive Erinnerungen,
+  CSV-Export, Widget und Face-ID-Sperre. Premium hebt das Limit auf und zeigt
+  den Preisverlauf. Wahlweise als kleines Jahresabo oder einmalig für immer.
+  Keine Wochen-Abos, keine versteckten Kosten.
+</p>
+
+<h3>Kommt eine iPad- oder Mac-Version?</h3>
+<p>
+  Butler ist zunächst eine iPhone-App. Wenn du Interesse an anderen Geräten
+  hast, schreib mir — Rückmeldungen entscheiden mit, was als Nächstes kommt.
+</p>
+
+<!-- ============================= ENGLISH ============================= -->
+<h2 id="english">English — Help &amp; Contact</h2>
+
+<p>
+  Butler keeps an eye on your subscriptions: what they cost per month and per
+  year, when the next payment is due, and when a cancellation deadline is
+  approaching.
+</p>
+
+<div class="contact">
+  <p>Questions, bugs, or a feature request? Just write to me:</p>
+  <p class="mail"><a href="mailto:guido.lammers@mac.com?subject=Butler%20Support">guido.lammers@mac.com</a></p>
+  <p style="color:var(--muted)">I usually reply within two business days.</p>
+</div>
+
+<p>
+  To help me help you faster, please include: your iPhone model, your iOS
+  version, and your Butler version (shown in the app under
+  <em>Settings → About → Version</em>).
+</p>
+
+<h3>I'm not getting any reminders</h3>
+<p>
+  Butler creates reminders directly on your iPhone, which requires notification
+  permission. Check <em>Settings → Notifications → Butler</em> and make sure
+  “Allow Notifications” is on. Also check that the subscription actually has a
+  reminder configured, under <em>Reminders</em> in its detail view. If a Focus
+  mode such as Do Not Disturb is active, the reminder is still delivered — just
+  quietly, into Notification Center.
+</p>
+
+<h3>How do I cancel Butler Premium?</h3>
+<p>
+  The yearly plan is managed by Apple like any other App Store subscription, not
+  inside Butler. Open iOS <em>Settings</em>, tap your name at the top, then
+  <em>Subscriptions</em>, select Butler and tap <em>Cancel Subscription</em>.
+  Premium stays active until the end of the period you already paid for. The
+  one-time “forever” purchase is not a subscription and needs no cancelling.
+</p>
+
+<h3>I bought Premium but the app doesn't show it</h3>
+<p>
+  This usually happens after switching devices or reinstalling. Go to
+  <em>Settings → Restore purchases</em> in Butler. You need to be signed in with
+  the same Apple Account you purchased with.
+</p>
+
+<h3>Where is my data stored?</h3>
+<p>
+  Only on your iPhone. Butler has no server and asks for no account. See the
+  <a href="privacy.html">privacy policy</a> for details.
+</p>
+
+<h3>How do I get my data out?</h3>
+<p>
+  <em>Settings → Export CSV.</em> You get a spreadsheet file with all your
+  subscriptions that opens in Numbers, Excel or anything else. Export is
+  included in the free version — your data stays yours whether you pay or not.
+</p>
+
+<h3>How do I delete all my data?</h3>
+<p>
+  Delete the app. Everything is stored locally, so that removes all of it.
+  Nothing is left behind on a server, because there isn't one.
+</p>
+
+<!-- ============================= IMPRESSUM ============================= -->
+<h2 id="impressum">Impressum</h2>
+
+<p>
+  Angaben gemäß § 5 DDG:<br>
+  Guido Lammers<br>
+  Enzianstraße 13<br>
+  69469 Weinheim<br>
+  Deutschland
+</p>
+<p>
+  Kontakt:<br>
+  E-Mail: <a href="mailto:guido.lammers@mac.com">guido.lammers@mac.com</a>
+</p>
+<p>
+  Umsatzsteuer: Als Kleinunternehmer im Sinne des § 19 UStG wird keine
+  Umsatzsteuer berechnet und keine Umsatzsteuer-Identifikationsnummer geführt.
+</p>
+<p>
+  Verantwortlich für den Inhalt:<br>
+  Guido Lammers, Anschrift wie oben.
+</p>
+
+<footer>
+  <p>
+    Butler — <a href="privacy.html">Datenschutzerklärung / Privacy Policy</a>
+  </p>
+  <p>© 2026 Guido Lammers</p>
+</footer>
+
+</div>
+</body>
+</html>
